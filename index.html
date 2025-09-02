@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>قسم الإعلام</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      font-family: 'Tajawal', sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #004d26, #00c6ff);
+      flex-direction: column;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      max-width: 900px; /* مناسب للشاشات الكبيرة */
+      gap: 30px;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 40px 25px; /* حجم مريح للكروت */
+      width: 80%;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+      text-decoration: none;
+      color: #000;
+      text-align: center;
+      font-size: 1.3em;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .card h3 {
+      color: #004d26;
+      margin-bottom: 15px;
+      font-size: 2em;
+    }
+
+    .card p {
+      font-size: 1.2em;
+    }
+
+    /* أجهزة متوسطة (لابتوب أصغر) */
+    @media (max-width: 992px) {
+      .card { padding: 45px 25px; width: 85%; }
+      .card h3 { font-size: 2.2em; }
+      .card p { font-size: 1.3em; }
+    }
+
+    /* أجهزة صغيرة (موبايل / تابليت) */
+    @media (max-width: 768px) {
+      .card { padding: 50px 25px; width: 90%; } /* أكبر شويه على الشاشات الصغيرة */
+      .card h3 { font-size: 2em; }
+      .card p { font-size: 1.3em; }
+    }
+
+    /* الموبايل الصغير جدًا */
+    @media (max-width: 480px) {
+      .card { padding: 55px 20px; width: 95%; } /* أكبر شويه أكثر */
+      .card h3 { font-size: 1.8em; }
+      .card p { font-size: 1.2em; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="https://bishatoshi.github.io/meadia-department2/" class="card" target="_blank">
+      <h3>📢 إضافة إعلان</h3>
+      <p>أدخل إعلان جديد وسيتم حفظه مباشرة.</p>
+    </a>
+
+    <a href="https://bishatoshi.github.io/meadia-department3/" class="card" target="_blank">
+      <h3>📂 إضافة مشروع</h3>
+      <p>ارفع مشروع جديد مع تفاصيله وصورته.</p>
+    </a>
+  </div>
+</body>
+</html>
